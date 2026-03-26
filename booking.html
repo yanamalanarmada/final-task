@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Booking</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="particles"></div>
+
+<header>
+  <h2>QuickBook</h2>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="booking.html">Book</a>
+  </nav>
+  <button id="toggleMode">🌙</button>
+</header>
+
+<section class="booking">
+  <h2>Book Now</h2>
+
+  <input id="name" placeholder="Your Name">
+
+  <select id="service">
+    <option>Doctor</option>
+    <option>Salon</option>
+    <option>Meeting</option>
+    <option>Gym</option>
+    <option>Tutor</option>
+    <option>Car Service</option>
+    <option>Spa</option>
+  </select>
+
+  <input type="date" id="date">
+  <input type="time" id="time">
+
+  <button onclick="book()">Confirm Booking</button>
+  <p id="msg"></p>
+</section>
+
+<section class="list">
+  <h2>Your Appointments</h2>
+  <div id="appointments"></div>
+</section>
+
+<footer>© 2026 QuickBook</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
